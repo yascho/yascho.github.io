@@ -10,7 +10,7 @@
 	</title>
 
 	<!-- Begin Jekyll SEO tag v2.7.1 -->
-<meta name="generator" content="Jekyll v4.2.1" />
+<meta name="generator" content="Jekyll v4.2.2" />
 <meta property="og:title" content="Yan Scholten" />
 <meta name="author" content="Yan Scholten" />
 <meta property="og:locale" content="en_US" />
@@ -24,7 +24,7 @@
 <meta name="twitter:site" content="@YanScholten" />
 <meta name="twitter:creator" content="@Yan Scholten" />
 <script type="application/ld+json">
-{"author":{"@type":"Person","name":"Yan Scholten"},"url":"https://yascho.github.io/publications","@type":"WebPage","description":"PhD student in Computer Science at the Technical University of Munich","headline":"Yan Scholten","dateModified":"2026-03-06T10:01:54+01:00","@context":"https://schema.org"}</script>
+{"headline":"Yan Scholten","dateModified":"2026-12-19T18:36:29+01:00","url":"https://yascho.github.io/publications","@type":"WebPage","description":"PhD student in Computer Science at the Technical University of Munich","author":{"@type":"Person","name":"Yan Scholten"},"@context":"https://schema.org"}</script>
 <!-- End Jekyll SEO tag -->
 
 	<meta name="google-site-verification" content="chbllHIfU7hyPiWimLppN2ds-jk7A3FxoRpNI2xsg8Q" />
@@ -114,7 +114,7 @@
 	
 
 <br>
-<span class="font-italic">arXiv preprint</span>,  2026.
+<span class="font-italic">International Conference on Learning Representations</span>, ICLR 2027.
 </div>
 <div class="btn-group pt-1 flex-wrap" role="group">
 	
@@ -130,14 +130,13 @@
 	
 	
 	
-  	<a role="button" onclick="var txt=`@misc{scholten2026activationdenoising,
+  	<a role="button" onclick="var txt=`@inproceedings{scholten2026activationdenoising,
   title = {Activation Denoising: A Robustness View on Parallel vs Sequential LLM Quantization},
   author = {Scholten, Yan and Lawrence, Rachel and Hensman, James and Günnemann, Stephan and Curth*, Alicia and Grazzi*, Riccardo},
-  year = {2026},
-  organization = {arXiv preprint},
-  eprint = {2610.07522},
-  archiveprefix = {arXiv},
-  primaryclass = {cs.LG},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  organization = {International Conference on Learning Representations},
+  year = {2027},
+  abbr = {ICLR},
   url = {https://arxiv.org/abs/2610.07522},
   pdf = {https://arxiv.org/pdf/2610.07522},
   abs = {Post-training quantization is a powerful tool for compressing large language models. The most scalable methods quantize every layer in parallel, but quantization errors then compound through the residual stream, as no layer corrects for the errors of the layers before it. Sequential quantization accounts for this error compounding by re-calibrating each layer on the already-quantized outputs of its predecessors, yielding stronger results but at the cost of a serial schedule that becomes a bottleneck at scale. As a solution, we propose parallel quantization with activation denoising, which recovers much of the sequential benefit while keeping quantization fully parallel. Rather than re-calibrating layer-by-layer, we take a robustness perspective and model the upstream error as noise, regularizing to be robust to it through a preprocessing step followed by metric-weighted rounding. Applied at every layer, this regularization forms a depth-compounding smoothness penalty that dampens how strongly quantization errors amplify through the model. Unlike orthogonal rotations commonly used in quantization, which must preserve the model's function, we multiply the weights by a more general linear transformation. We find that the two are complementary and their effects compound. Empirically, our robustness regularization recovers a significant part of sequential quantization's benefit in a single parallel pass, at a fraction of its time. Overall, by treating compounding quantization errors as a robustness problem, we offer a principled foundation for more efficient and accurate LLM quantization at scale.}
@@ -1037,7 +1036,7 @@
 
 <div class="container pe-0 ps-0 ps-md-3">
 
-  <h2>2026</h2>
+  <h2>2027</h2>
   <div class="container">
   	<ol class="bibliography"><li><div class="container mt-2 mb-3 ps-0 pe-0">
 <a class="title" href="https://arxiv.org/pdf/2610.07522">Activation Denoising: A Robustness View on Parallel vs Sequential LLM Quantization</a>
@@ -1069,7 +1068,7 @@
 	
 
 <br />
-<span class="font-italic">arXiv preprint</span>,  2026.
+<span class="font-italic">International Conference on Learning Representations</span>, ICLR 2027.
 </div>
 <div class="btn-group pt-1 flex-wrap" role="group">
 	
@@ -1085,14 +1084,13 @@
 	
 	
 	
-  	<a role="button" onclick="var txt=`@misc{scholten2026activationdenoising,
+  	<a role="button" onclick="var txt=`@inproceedings{scholten2026activationdenoising,
   title = {Activation Denoising: A Robustness View on Parallel vs Sequential LLM Quantization},
   author = {Scholten, Yan and Lawrence, Rachel and Hensman, James and Günnemann, Stephan and Curth*, Alicia and Grazzi*, Riccardo},
-  year = {2026},
-  organization = {arXiv preprint},
-  eprint = {2610.07522},
-  archiveprefix = {arXiv},
-  primaryclass = {cs.LG},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  organization = {International Conference on Learning Representations},
+  year = {2027},
+  abbr = {ICLR},
   url = {https://arxiv.org/abs/2610.07522},
   pdf = {https://arxiv.org/pdf/2610.07522},
   abs = {Post-training quantization is a powerful tool for compressing large language models. The most scalable methods quantize every layer in parallel, but quantization errors then compound through the residual stream, as no layer corrects for the errors of the layers before it. Sequential quantization accounts for this error compounding by re-calibrating each layer on the already-quantized outputs of its predecessors, yielding stronger results but at the cost of a serial schedule that becomes a bottleneck at scale. As a solution, we propose parallel quantization with activation denoising, which recovers much of the sequential benefit while keeping quantization fully parallel. Rather than re-calibrating layer-by-layer, we take a robustness perspective and model the upstream error as noise, regularizing to be robust to it through a preprocessing step followed by metric-weighted rounding. Applied at every layer, this regularization forms a depth-compounding smoothness penalty that dampens how strongly quantization errors amplify through the model. Unlike orthogonal rotations commonly used in quantization, which must preserve the model's function, we multiply the weights by a more general linear transformation. We find that the two are complementary and their effects compound. Empirically, our robustness regularization recovers a significant part of sequential quantization's benefit in a single parallel pass, at a fraction of its time. Overall, by treating compounding quantization errors as a robustness problem, we offer a principled foundation for more efficient and accurate LLM quantization at scale.}
@@ -1105,8 +1103,12 @@
 		Post-training quantization is a powerful tool for compressing large language models. The most scalable methods quantize every layer in parallel, but quantization errors then compound through the residual stream, as no layer corrects for the errors of the layers before it. Sequential quantization accounts for this error compounding by re-calibrating each layer on the already-quantized outputs of its predecessors, yielding stronger results but at the cost of a serial schedule that becomes a bottleneck at scale. As a solution, we propose parallel quantization with activation denoising, which recovers much of the sequential benefit while keeping quantization fully parallel. Rather than re-calibrating layer-by-layer, we take a robustness perspective and model the upstream error as noise, regularizing to be robust to it through a preprocessing step followed by metric-weighted rounding. Applied at every layer, this regularization forms a depth-compounding smoothness penalty that dampens how strongly quantization errors amplify through the model. Unlike orthogonal rotations commonly used in quantization, which must preserve the model’s function, we multiply the weights by a more general linear transformation. We find that the two are complementary and their effects compound. Empirically, our robustness regularization recovers a significant part of sequential quantization’s benefit in a single parallel pass, at a fraction of its time. Overall, by treating compounding quantization errors as a robustness problem, we offer a principled foundation for more efficient and accurate LLM quantization at scale.
 	</div>
 </div>
-</div></li>
-<li><div class="container mt-2 mb-3 ps-0 pe-0">
+</div></li></ol>
+  </div>
+
+  <h2>2026</h2>
+  <div class="container">
+  	<ol class="bibliography"><li><div class="container mt-2 mb-3 ps-0 pe-0">
 <a class="title" href="https://arxiv.org/pdf/2605.21780">Provable Robustness against Backdoor Attacks via the Primal-Dual Perspective on Differential Privacy</a>
 <br />
 <div class="container authors p-0">
